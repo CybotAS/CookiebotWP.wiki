@@ -1,5 +1,3 @@
-# WP Core Consent Level API
-
 ## General
 Nearly 2 years ago we asked for an API that could signal the users consent state to other plugins. It is now in development. 
 
